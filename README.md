@@ -6,7 +6,7 @@
 
 Servidor local de testes para o aplicativo Flutter **Treinaê**, desenvolvido no trabalho final de Mobile 2. Simula autenticação, perfil, fichas, execução de treinos, histórico e resumo mensal por meio de **22 operações HTTP**.
 
-A implementação foi originalmente preparada a partir do contrato `Treinae_Documentacao_API.pdf` (v1.0, 30/10/2026). **O PDF não está incluído nesta branch.** As rotas disponíveis estão documentadas abaixo e na coleção Postman; os testes verificam o comportamento do servidor enviado.
+A implementação foi originalmente preparada a partir do [contrato da API — PDF](docs/Treinae_Documentacao_API.pdf) (v1.0, 30/10/2026). O documento define as requisições, respostas e regras de comunicação entre o aplicativo Flutter e o servidor. As rotas disponíveis estão documentadas abaixo e na coleção Postman; os testes verificam o comportamento do servidor enviado.
 
 As alterações funcionam: criar uma ficha a adiciona à lista; concluir uma sessão a coloca no histórico e atualiza o resumo mensal. Os dados são guardados em `data/db.json` e continuam disponíveis após fechar e abrir o servidor.
 
@@ -16,7 +16,7 @@ Esta branch contém o servidor de testes na **raiz do repositório**. O código 
 
 | Caminho | Finalidade |
 | --- | --- |
-| `server.py` | Servidor HTTP e regras da API |
+| [`docs/Treinae_Documentacao_API.pdf`](docs/Treinae_Documentacao_API.pdf) | Contrato da API: requisições, respostas e regras |\n| `server.py` | Servidor HTTP e regras da API |
 | `start.bat` | Iniciar o servidor no Windows |
 | `data/db.json` | Banco inicial de demonstração, com três fichas e sem sessões ou tokens |
 | `tests/test_api.py` | 36 testes automatizados |
@@ -242,7 +242,7 @@ No Linux/macOS, troque `py -3` por `python3`. Os testes usam arquivos temporári
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| `server.py` | Implementação da API e inicialização do servidor |
+| [`docs/Treinae_Documentacao_API.pdf`](docs/Treinae_Documentacao_API.pdf) | Contrato original da API, v1.0 de 30/10/2026 |\n| `server.py` | Implementação da API e inicialização do servidor |
 | `start.bat` | Atalho para iniciar no Windows |
 | `Treinae_Mock.postman_collection.json` | Exemplos das 22 operações para importar no Postman |
 | `tests/test_api.py` | Testes automatizados |

@@ -1,7 +1,7 @@
 # Validação do mock Treinaê
 
 **Data da nova execução:** 03/12/2026  
-**Referência original:** Treinae_Documentacao_API.pdf, v1.0, 30/10/2026 (PDF não incluído nesta branch; não reconferido nesta execução)  
+**Referência original:** Treinae_Documentacao_API.pdf, v1.0, 30/10/2026 ([PDF incluído em docs](docs/Treinae_Documentacao_API.pdf); a execução dos testes não incluiu uma nova conferência integral do contrato)  
 **Ambiente desta execução:** Linux, Python 3.12.16
 
 ## Resultado
