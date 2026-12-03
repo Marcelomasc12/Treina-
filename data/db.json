@@ -1,0 +1,129 @@
+{
+  "users": {
+    "usr_2843c8d6a6093e74": {
+      "id": "usr_2843c8d6a6093e74",
+      "name": "Marcelo Negrão",
+      "email": "marcelo@treinae.dev",
+      "avatarUrl": null,
+      "monthlyGoal": 16,
+      "createdAt": "2026-12-03T22:36:18.074887Z",
+      "passwordHash": "af84ea2e017dd84022f806aa97b29551:63d3b8b44a2072d2bb258c6c92bc12b8216881f5a90ed8bd073e16ac7f7a557e"
+    }
+  },
+  "tokens": {},
+  "resets": {},
+  "workouts": {
+    "wrk_37ca2f44045afee0": {
+      "id": "wrk_37ca2f44045afee0",
+      "userId": "usr_2843c8d6a6093e74",
+      "name": "Treino A",
+      "description": "Peito e tríceps",
+      "exercises": [
+        {
+          "id": "wex_d669394484062bcf",
+          "name": "Supino reto",
+          "muscleGroup": "peito",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 60,
+          "note": null
+        },
+        {
+          "id": "wex_6f9a662c86e83146",
+          "name": "Supino inclinado",
+          "muscleGroup": "peito",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 60,
+          "note": null
+        },
+        {
+          "id": "wex_6f917c61d9a68358",
+          "name": "Tríceps na polia",
+          "muscleGroup": "triceps",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 60,
+          "note": null
+        }
+      ],
+      "createdAt": "2026-12-03T22:36:18.091062Z",
+      "updatedAt": "2026-12-03T22:36:18.091062Z"
+    },
+    "wrk_a9313aacc76c7c7c": {
+      "id": "wrk_a9313aacc76c7c7c",
+      "userId": "usr_2843c8d6a6093e74",
+      "name": "Treino B",
+      "description": "Costas e bíceps",
+      "exercises": [
+        {
+          "id": "wex_de063077effcd952",
+          "name": "Puxada frontal",
+          "muscleGroup": "costas",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 60,
+          "note": null
+        },
+        {
+          "id": "wex_627de48b0ab2fb1e",
+          "name": "Remada baixa",
+          "muscleGroup": "costas",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 60,
+          "note": null
+        },
+        {
+          "id": "wex_7c8374f7ce6d4725",
+          "name": "Rosca direta",
+          "muscleGroup": "biceps",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 60,
+          "note": null
+        }
+      ],
+      "createdAt": "2026-12-03T22:36:18.091447Z",
+      "updatedAt": "2026-12-03T22:36:18.091447Z"
+    },
+    "wrk_03631084dd740896": {
+      "id": "wrk_03631084dd740896",
+      "userId": "usr_2843c8d6a6093e74",
+      "name": "Treino C",
+      "description": "Pernas e ombros",
+      "exercises": [
+        {
+          "id": "wex_9afb0e3e860d1647",
+          "name": "Agachamento livre",
+          "muscleGroup": "pernas",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 60,
+          "note": null
+        },
+        {
+          "id": "wex_35b49d87ea35de48",
+          "name": "Leg press",
+          "muscleGroup": "pernas",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 60,
+          "note": null
+        },
+        {
+          "id": "wex_e41155cdaaeb70ce",
+          "name": "Elevação lateral",
+          "muscleGroup": "ombros",
+          "sets": 3,
+          "reps": 10,
+          "restSeconds": 60,
+          "note": null
+        }
+      ],
+      "createdAt": "2026-12-03T22:36:18.091908Z",
+      "updatedAt": "2026-12-03T22:36:18.091908Z"
+    }
+  },
+  "sessions": {}
+}
