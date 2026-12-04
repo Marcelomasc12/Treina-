@@ -1,0 +1,9 @@
+name: treinae_core
+description: "Modelos e comunicação com a API do Treinaê"
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+dependencies:
+  http: ^1.6.0
